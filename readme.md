@@ -147,11 +147,9 @@ ubot được thiết kế với triết lý **dễ tùy biến** và **dễ ti�
 
 > **Lưu ý:** Các bước sau chỉ cần thực hiện **một lần duy nhất** khi sử dụng bo mạch mới.
 
+---
 #### **Bước 1️⃣ • Vào chế độ Bootloader**
 
-<table>
-<tr>
-<td width="70%">
 
 1. Tìm nút **BOOT** trên ESP32-C3 Supermini
 2. **Giữ chặn** nút BOOT

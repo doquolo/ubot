@@ -149,6 +149,7 @@ ubot is designed with a philosophy of being **hackable** and **easily accessible
 
 > **Note:** These steps only need to be performed **once** when using a new board.
 
+---
 #### **Step 1️⃣ • Enter Bootloader Mode**
 
 <table>
